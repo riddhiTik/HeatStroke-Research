@@ -1,0 +1,6 @@
+Proposed_Model,Comparison_Model,Test,Test_Statistic,P_Value,Alpha,Significance
+Proposed EST-SATRON,Proposed,Wilcoxon Signed-Rank,0.0,8.985122538253986e-21,0.05,Significant
+Proposed EST-SATRON,ESN,Wilcoxon Signed-Rank,773.0,5.28212584438901e-13,0.05,Significant
+Proposed EST-SATRON,GRU,Wilcoxon Signed-Rank,416.0,2.377313653117131e-16,0.05,Significant
+Proposed EST-SATRON,Bi-LSTM,Wilcoxon Signed-Rank,333.0,3.4568891636884803e-17,0.05,Significant
+Proposed EST-SATRON,LSTM,Wilcoxon Signed-Rank,456.0,5.910917794217912e-16,0.05,Significant

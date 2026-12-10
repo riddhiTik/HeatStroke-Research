@@ -1,0 +1,76 @@
+Feature,Weight
+Daily Ingested Water (L),0.008174852244170009
+Time of year (month),0.030050118823108422
+Cardiovascular disease history,0.01596297778230722
+Dehydration,0.0005974958003164052
+Heat Index (HI),0.010982080638809427
+Diastolic BP,0.003311770179465161
+Environmental temperature (C),0.012345768918524938
+Sickle Cell Trait (SCT),0.0005974958003164052
+Systolic BP,0.0022952141053485873
+Weight (kg),0.030672703655000258
+Patient temperature,0.009546489182139852
+Rectal temperature (deg C),0.02041348968746647
+Relative Humidity,0.007354785611030543
+Exposure to sun,0.019442324434735973
+BMI,0.028016413934447912
+Exertional (1) vs classic (0),0.01267624366851239
+Barometric Pressure,0.0
+Heart / Pulse rate (b/min),0.009177195085039058
+Age,0.013385912242929116
+Sweating,0.08736727640449983
+"Skin color (flushed/normal=1, pale=0.5, cyatonic=0)",0.010964863058410861
+Strenuous exercise,0.036462137093791876
+Nationality,0.08742712742694238
+Sex,0.08825489750004628
+Hot/dry skin,0.024370524799323123
+Time of day,0.02836890638250349
+Degree Centrality,0.0
+Weighted Degree,0.006635883431249075
+In-Degree,0.006635883431249075
+Out-Degree,0.006635883431249075
+Betweenness Centrality,0.006895700713584081
+Closeness Centrality,0.0
+Eigenvector Centrality,0.004802320069530071
+PageRank Score,8.473434635698371e-36
+Katz Centrality,0.0
+Harmonic Centrality,0.0
+Local Clustering Coefficient,0.017574928210259293
+Triangle Count,0.0
+k-Core Number,0.0
+Community Membership,0.0
+Community Size,0.0
+Average Neighbor Degree,0.0
+Node Activity Score,0.0068957007135840845
+Eccentricity,0.0
+Average Shortest Path,0.0
+Common Neighbor Count,0.0
+Jaccard Similarity,0.0
+Adamic-Adar Index,0.0
+Edge Betweenness Centrality,0.008003559611705787
+Graph Density,0.0
+Average Path Length,0.0
+Graph Diameter,0.0
+Graph Radius,0.0
+Node Connectivity,0.0
+Edge Connectivity,0.0
+Modularity Score,0.0009025037902751185
+Assortativity Coefficient,0.0
+Spectral Radius,0.012601550241740134
+Algebraic Connectivity,0.021289405152953366
+Laplacian Energy,0.010524754254124333
+Graph Entropy,0.0
+Network Efficiency,0.0
+Adjacency Eigenvalue Mean,3.7895371589913464e-33
+Adjacency Eigenvalue Max,0.012601550241740134
+Laplacian Eigenvalue Mean,0.00650334855797991
+Laplacian Eigenvalue Max,0.010531804879671017
+Edge Weight Mean,0.006635883431249075
+Edge Weight Std,0.025869414140372467
+Edge Weight Min,0.0
+Edge Weight Max,0.032477600051962874
+Cluster,0.0862260492816544
+Maximum Membership,0.018938958727504066
+Cluster_0_Membership,0.01778620093905385
+Cluster_1_Membership,0.01778620093967318
+Demographic Group,0.05702585129844944

@@ -1,0 +1,89 @@
+Feature,Importance
+Laplacian Energy,0.0002149922626370523
+State Probability 4,0.00016644317921053883
+Cluster,0.0001478788647894664
+Eigenvector Centrality,0.00013735085514642148
+Laplacian Eigenvalue Max,0.00012986809341063326
+Edge Weight Mean,0.00012319754406373142
+Exposure to sun,0.00011881632031542502
+Algebraic Connectivity,0.00011560934375691453
+Age,0.00011532096428374695
+Edge Weight Std,0.00011346728976627997
+Rectal temperature (deg C),9.782699412860646e-05
+Cluster_1_Membership,9.612138486046794e-05
+Patient temperature,9.071043831156967e-05
+Spectral Radius,8.836814106695111e-05
+State Probability 2,8.643123991409036e-05
+Heat Stress Risk Label,8.515959634972937e-05
+Edge Betweenness Centrality,7.520705114161597e-05
+State Probability 1,7.384651071428081e-05
+Hidden State,6.817529827477718e-05
+State Probability 6,6.568581118241127e-05
+State Probability 0,6.276039383152259e-05
+Personalized Vulnerability Index,6.093998591743926e-05
+Weighted Degree,5.941023978428701e-05
+In-Degree,5.833247276008864e-05
+Out-Degree,5.671310240700296e-05
+Local Clustering Coefficient,5.513764019081964e-05
+Edge Weight Max,5.3861726449067654e-05
+Strenuous exercise,5.303065211285185e-05
+Risk_Label,5.2992643588334864e-05
+Diastolic BP,5.184216654673383e-05
+Cluster_0_Membership,4.998164113562817e-05
+Exertional (1) vs classic (0),4.909679556857669e-05
+Heat Index (HI),4.753313154442121e-05
+Enhanced Hidden State,4.7385977657852164e-05
+Nationality,4.69195180887707e-05
+Sweating,4.389677818393596e-05
+Relative Humidity,4.380440016463145e-05
+Betweenness Centrality,4.0828129667162095e-05
+Adjacency Eigenvalue Max,3.7601727935173356e-05
+State Probability 3,3.7033282908942444e-05
+Node Activity Score,3.663436218525431e-05
+Hot/dry skin,3.3365798442305304e-05
+"Skin color (flushed/normal=1, pale=0.5, cyatonic=0)",3.2218534660275745e-05
+Maximum Membership,2.9572845850865787e-05
+Laplacian Eigenvalue Mean,2.888868638393706e-05
+Cardiovascular disease history,2.672614256272577e-05
+Environmental temperature (C),2.0431868175463572e-05
+Demographic Group,1.703515829382188e-05
+Heart / Pulse rate (b/min),1.2857765026109028e-05
+Weight (kg),1.277615565851125e-05
+State Momentum,1.2651520075717126e-05
+Dehydration,1.22288164345103e-05
+Daily Ingested Water (L),1.1237553792555393e-05
+Time of year (month),1.0514971389303176e-05
+Time of day,9.724127041018929e-06
+Sex,9.172302931432566e-06
+Systolic BP,8.120286650652637e-06
+BMI,6.935943017799724e-06
+State Probability 5,1.7569910268855885e-06
+Node Connectivity,0.0
+Katz Centrality,0.0
+k-Core Number,0.0
+Triangle Count,0.0
+Harmonic Centrality,0.0
+Degree Centrality,0.0
+PageRank Score,0.0
+Closeness Centrality,0.0
+Community Size,0.0
+Barometric Pressure,0.0
+Sickle Cell Trait (SCT),0.0
+Community Membership,0.0
+Average Neighbor Degree,0.0
+Edge Connectivity,0.0
+Eccentricity,0.0
+Edge Weight Min,0.0
+Common Neighbor Count,0.0
+Jaccard Similarity,0.0
+Adamic-Adar Index,0.0
+Graph Density,0.0
+Adjacency Eigenvalue Mean,0.0
+Network Efficiency,0.0
+Graph Entropy,0.0
+Average Path Length,0.0
+Graph Diameter,0.0
+Graph Radius,0.0
+Assortativity Coefficient,0.0
+Modularity Score,0.0
+Average Shortest Path,0.0
